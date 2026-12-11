@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: activity-engine-demo
+  mvc:
+    throw-exception-if-no-handler-found: false
+
+logging:
+  level:
+    root: INFO
+    com.example.engine: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n"

@@ -1,0 +1,13 @@
+# 统一按 LF 存储与检出，避免 Windows / macOS 协作时整文件 diff
+* text=auto eol=lf
+
+*.java   text eol=lf
+*.xml    text eol=lf
+*.yml    text eol=lf
+*.md     text eol=lf
+*.sh     text eol=lf
+
+# 二进制文件不参与换行符转换
+*.jar    binary
+*.png    binary
+*.jpg    binary
